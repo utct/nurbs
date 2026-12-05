@@ -1,0 +1,5 @@
+[submodule "chai3d"]
+	path = chai3d
+	url = https://github.com/ucalgary-shivers/chai3d.git
+	branch = ucalgary-shivers
+	ignore = untracked
