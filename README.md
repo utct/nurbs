@@ -2,6 +2,7 @@
 
 An interactive tool to sculpt and manipulate NURBS surfaces with haptic feedback using a Novint Haptic Falcon.
 
+![NURBS surface being sculpted with the Falcon](screen.png)
 
 ## Requirements
 
